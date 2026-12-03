@@ -1,3 +1,5 @@
+[![Made with pollinations.ai](https://raw.githubusercontent.com/pollinations/pollinations/main/packages/ui/src/brand/badge-made-with.svg)](https://pollinations.ai/?ref=badge)
+
 # poster — a skill that makes posters with type you can actually read
 
 Image models are bad at words. Ask one for "a poster that says OPEN LATE" and you get elegant
