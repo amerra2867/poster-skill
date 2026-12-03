@@ -1,0 +1,14 @@
+{
+  "title": "Nothing here is verified. That is the point.",
+  "eyebrow": "Field note 12 · llms.txt",
+  "mark": "rowanhexen.com",
+  "subtitle": "49 sites publish a machine file. Eight of them state a price their own pages contradict. The check takes an afternoon; the quotes are in the report.",
+  "footer": "Receipts, not adjectives",
+  "palette": { "bg": "#0b0f12", "ink": "#eef3f2", "accent": "#7fd1b9" },
+  "size": "1080x1080",
+  "art": {
+    "prompt": "a stack of printed pages on a dark desk, one page marked with a green pen, cold window light from the left",
+    "style": "top-down editorial still life, high detail, muted colours",
+    "model": "flux"
+  }
+}
