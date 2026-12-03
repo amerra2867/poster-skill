@@ -1,2 +1,5 @@
 node_modules/
+node_modules_pc
 *.log
+examples/poster.html
+examples/art.png
