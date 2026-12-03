@@ -2,6 +2,9 @@
 
 # poster — a skill that makes posters with type you can actually read
 
+**Install it from the Agensi marketplace: https://www.agensi.io/skills/poster-maker-with-legible-type**
+— or clone this repo and run it directly, as below.
+
 Image models are bad at words. Ask one for "a poster that says OPEN LATE" and you get elegant
 gibberish nine times out of ten. This skill stops fighting that: **Pollinations generates only the
 artwork**, and the words are composed in real HTML/CSS and screenshotted. The type is sharp, spelled
